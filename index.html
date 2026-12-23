@@ -455,7 +455,7 @@ section[id]{scroll-margin-top:80px}
 <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST" style="display: flex; flex-direction: column; gap: 18px">
 <h3 class="h3">Solicitar orçamento</h3>
 <input type="hidden" name="access_key" value="756d4bc5-d88b-41b1-bf33-a3fb401c4d30">
-<input type="hidden" name="subject" value="Novo pedido de orçamento pelo site H7">
+<input type="hidden" name="subject" id="subjectInput" value="Novo pedido de orçamento pelo site H7">
 <input type="hidden" name="from_name" value="Site H7 Produções">
 <input type="hidden" name="servicos" value="Painel de LED" id="servicosInput">
 <input type="hidden" name="redirect" value="https://h7producoes.com/#pedido-enviado">
@@ -539,6 +539,10 @@ section[id]{scroll-margin-top:80px}
   chips.forEach(function(c){c.addEventListener('click',function(){var on=c.classList.toggle('chip-on');c.setAttribute('aria-pressed',on?'true':'false');input.value=servicos()||'Não informado';});});
 
   var form=document.getElementById('quoteForm'), sent=document.getElementById('sentBox');
+  form.addEventListener('submit',function(){
+    var emp=(form.elements['empresa'].value||'').trim(), nome=(form.elements['nome'].value||'').trim();
+    document.getElementById('subjectInput').value='Orçamento – '+(emp||nome||'Site H7')+(emp&&nome?' ('+nome+')':'');
+  });
   function showSent(v){sent.hidden=!v;form.hidden=v;}
   if(location.hash==='#pedido-enviado'){showSent(true);setTimeout(function(){document.getElementById('orcamento').scrollIntoView();},50);}
   document.getElementById('resetBtn').addEventListener('click',function(){form.reset();history.replaceState(null,'',location.pathname);showSent(false);});
