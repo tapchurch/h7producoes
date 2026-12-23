@@ -128,7 +128,9 @@ a{color:#3fe4ff}a:hover{color:#9ff2ff}
 @media (prefers-reduced-motion:reduce){.mtrack{animation:none}.marquee{overflow-x:auto}}
 .logos{list-style:none;margin:0;padding:0 12px 0 0;display:flex;gap:12px}
 .logo{flex:none;width:150px;display:flex;align-items:center;justify-content:center;min-height:80px;padding:10px;border-radius:14px;background:#0b0f12;border:1px solid #1c262c;text-align:center;font:600 15px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.01em;color:#9aa7ae}
-.logo img{max-width:100%;max-height:44px;filter:grayscale(1) brightness(1.7);opacity:.85}
+.logo img{max-width:100%;max-height:34px;width:auto;height:auto;opacity:.82;transition:opacity .2s}
+.logo-sq img{max-height:48px}
+.logo:hover img{opacity:1}
 .logo:hover{border-color:#3fe4ff;color:#eef4f6}
 
 /* vídeo real */
@@ -183,6 +185,8 @@ a{color:#3fe4ff}a:hover{color:#9ff2ff}
   .robot{width:280px}
   .logos{gap:16px;padding-right:16px}
   .logo{width:210px;min-height:104px;padding:16px;font-size:20px;border-radius:16px}
+  .logo img{max-height:44px}
+  .logo-sq img{max-height:64px}
   .gal{grid-auto-flow:dense}
   .vfeat{grid-template-columns:380px minmax(0,1fr);gap:64px}
   .vtext{max-width:520px}
@@ -282,37 +286,37 @@ section[id]{scroll-margin-top:80px}
 <div class="marquee">
 <div class="mtrack">
 <ul class="logos" aria-label="Clientes">
-<li class="logo">Bayer</li>
-<li class="logo">LG</li>
-<li class="logo">Samsung</li>
-<li class="logo">FMC</li>
-<li class="logo">Corteva</li>
-<li class="logo">Pioneer</li>
-<li class="logo">ADM do Brasil</li>
+<li class="logo logo-sq"><img src="img/clientes/bayer.webp" alt="Bayer" loading="lazy" decoding="async"></li>
+<li class="logo logo-sq"><img src="img/clientes/lg.webp" alt="LG" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/samsung.webp" alt="Samsung" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/fmc.webp" alt="FMC" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/corteva.webp" alt="Corteva" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/pioneer.webp" alt="Pioneer" loading="lazy" decoding="async"></li>
+<li class="logo logo-sq"><img src="img/clientes/adm.webp" alt="ADM do Brasil" loading="lazy" decoding="async"></li>
 <li class="logo">Sicredi</li>
-<li class="logo">Polenghi</li>
+<li class="logo logo-sq"><img src="img/clientes/polenghi.webp" alt="Polenghi" loading="lazy" decoding="async"></li>
 <li class="logo">Farmácia Nacional</li>
 <li class="logo">Maqnelson</li>
 <li class="logo">Nutramedic</li>
 <li class="logo">Grower</li>
-<li class="logo">Inconew</li>
+<li class="logo"><img src="img/clientes/inconew.webp" alt="Inconew" loading="lazy" decoding="async"></li>
 <li class="logo">WTC Business Club</li>
 </ul>
 <ul class="logos" aria-hidden="true">
-<li class="logo">Bayer</li>
-<li class="logo">LG</li>
-<li class="logo">Samsung</li>
-<li class="logo">FMC</li>
-<li class="logo">Corteva</li>
-<li class="logo">Pioneer</li>
-<li class="logo">ADM do Brasil</li>
+<li class="logo logo-sq"><img src="img/clientes/bayer.webp" alt="Bayer" loading="lazy" decoding="async"></li>
+<li class="logo logo-sq"><img src="img/clientes/lg.webp" alt="LG" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/samsung.webp" alt="Samsung" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/fmc.webp" alt="FMC" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/corteva.webp" alt="Corteva" loading="lazy" decoding="async"></li>
+<li class="logo"><img src="img/clientes/pioneer.webp" alt="Pioneer" loading="lazy" decoding="async"></li>
+<li class="logo logo-sq"><img src="img/clientes/adm.webp" alt="ADM do Brasil" loading="lazy" decoding="async"></li>
 <li class="logo">Sicredi</li>
-<li class="logo">Polenghi</li>
+<li class="logo logo-sq"><img src="img/clientes/polenghi.webp" alt="Polenghi" loading="lazy" decoding="async"></li>
 <li class="logo">Farmácia Nacional</li>
 <li class="logo">Maqnelson</li>
 <li class="logo">Nutramedic</li>
 <li class="logo">Grower</li>
-<li class="logo">Inconew</li>
+<li class="logo"><img src="img/clientes/inconew.webp" alt="Inconew" loading="lazy" decoding="async"></li>
 <li class="logo">WTC Business Club</li>
 </ul>
 </div>
